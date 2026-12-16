@@ -1,0 +1,274 @@
+{
+  "source_file": "5035.pdf",
+  "number_of_pages": 17,
+  "number_of_tables": 14,
+  "coordinate_system": "PDF points; origin at the top-left of each page",
+  "tables": [
+    {
+      "table_id": "page_004_table_01",
+      "page": 4,
+      "table_number": 1,
+      "top": 214.6999999999999,
+      "bottom": 511.0750093749999,
+      "x0": 66.264,
+      "x1": 470.49999,
+      "height": 296.375009375,
+      "width": 404.23599,
+      "bbox": [
+        66.264,
+        214.6999999999999,
+        470.49999,
+        511.0750093749999
+      ],
+      "markdown_file": "tables\\page_004_table_01.md",
+      "csv_file": "tables\\page_004_table_01.csv"
+    },
+    {
+      "table_id": "page_005_table_01",
+      "page": 5,
+      "table_number": 1,
+      "top": 83.65999999999997,
+      "bottom": 691.90001,
+      "x0": 60.864,
+      "x1": 475.900005,
+      "height": 608.24001,
+      "width": 415.03600500000005,
+      "bbox": [
+        60.864,
+        83.65999999999997,
+        475.900005,
+        691.90001
+      ],
+      "markdown_file": "tables\\page_005_table_01.md",
+      "csv_file": "tables\\page_005_table_01.csv"
+    },
+    {
+      "table_id": "page_005_table_02",
+      "page": 5,
+      "table_number": 2,
+      "top": 219.0866661111111,
+      "bottom": 279.649995,
+      "x0": 107.20400000000001,
+      "x1": 388.966005,
+      "height": 60.56332888888889,
+      "width": 281.762005,
+      "bbox": [
+        107.20400000000001,
+        219.0866661111111,
+        388.966005,
+        279.649995
+      ],
+      "markdown_file": "tables\\page_005_table_02.md",
+      "csv_file": "tables\\page_005_table_02.csv"
+    },
+    {
+      "table_id": "page_005_table_03",
+      "page": 5,
+      "table_number": 3,
+      "top": 292.009995,
+      "bottom": 352.61001,
+      "x0": 107.20400000000001,
+      "x1": 388.966005,
+      "height": 60.600014999999985,
+      "width": 281.762005,
+      "bbox": [
+        107.20400000000001,
+        292.009995,
+        388.966005,
+        352.61001
+      ],
+      "markdown_file": "tables\\page_005_table_03.md",
+      "csv_file": "tables\\page_005_table_03.csv"
+    },
+    {
+      "table_id": "page_006_table_01",
+      "page": 6,
+      "table_number": 1,
+      "top": 125.17999999999995,
+      "bottom": 706.6600099999998,
+      "x0": 68.064,
+      "x1": 468.700005,
+      "height": 581.4800099999999,
+      "width": 400.63600499999995,
+      "bbox": [
+        68.064,
+        125.17999999999995,
+        468.700005,
+        706.6600099999998
+      ],
+      "markdown_file": "tables\\page_006_table_01.md",
+      "csv_file": "tables\\page_006_table_01.csv"
+    },
+    {
+      "table_id": "page_007_table_01",
+      "page": 7,
+      "table_number": 1,
+      "top": 83.65999999999997,
+      "bottom": 553.3899799999999,
+      "x0": 68.25347368421053,
+      "x1": 468.17400325,
+      "height": 469.72997999999995,
+      "width": 399.9205295657895,
+      "bbox": [
+        68.25347368421053,
+        83.65999999999997,
+        468.17400325,
+        553.3899799999999
+      ],
+      "markdown_file": "tables\\page_007_table_01.md",
+      "csv_file": "tables\\page_007_table_01.csv"
+    },
+    {
+      "table_id": "page_007_table_02",
+      "page": 7,
+      "table_number": 2,
+      "top": 566.58998,
+      "bottom": 721.7800099999998,
+      "x0": 68.25347368421053,
+      "x1": 468.17400325,
+      "height": 155.19002999999987,
+      "width": 399.9205295657895,
+      "bbox": [
+        68.25347368421053,
+        566.58998,
+        468.17400325,
+        721.7800099999998
+      ],
+      "markdown_file": "tables\\page_007_table_02.md",
+      "csv_file": "tables\\page_007_table_02.csv"
+    },
+    {
+      "table_id": "page_008_table_01",
+      "page": 8,
+      "table_number": 1,
+      "top": 83.65999999999997,
+      "bottom": 628.7800099999998,
+      "x0": 70.23733333333332,
+      "x1": 466.099997,
+      "height": 545.1200099999999,
+      "width": 395.86266366666666,
+      "bbox": [
+        70.23733333333332,
+        83.65999999999997,
+        466.099997,
+        628.7800099999998
+      ],
+      "markdown_file": "tables\\page_008_table_01.md",
+      "csv_file": "tables\\page_008_table_01.csv"
+    },
+    {
+      "table_id": "page_009_table_01",
+      "page": 9,
+      "table_number": 1,
+      "top": 493.15001,
+      "bottom": 614.0440059999999,
+      "x0": 72.69257142857143,
+      "x1": 463.917503125,
+      "height": 120.89399599999985,
+      "width": 391.2249316964286,
+      "bbox": [
+        72.69257142857143,
+        493.15001,
+        463.917503125,
+        614.0440059999999
+      ],
+      "markdown_file": "tables\\page_009_table_01.md",
+      "csv_file": "tables\\page_009_table_01.csv"
+    },
+    {
+      "table_id": "page_010_table_01",
+      "page": 10,
+      "table_number": 1,
+      "top": 99.5,
+      "bottom": 271.009995,
+      "x0": 140.66000499999998,
+      "x1": 396.070005,
+      "height": 171.509995,
+      "width": 255.41,
+      "bbox": [
+        140.66000499999998,
+        99.5,
+        396.070005,
+        271.009995
+      ],
+      "markdown_file": "tables\\page_010_table_01.md",
+      "csv_file": "tables\\page_010_table_01.csv"
+    },
+    {
+      "table_id": "page_010_table_02",
+      "page": 10,
+      "table_number": 2,
+      "top": 526.6300099999999,
+      "bottom": 621.22001,
+      "x0": 103.82,
+      "x1": 432.93998999999997,
+      "height": 94.59000000000015,
+      "width": 329.11999,
+      "bbox": [
+        103.82,
+        526.6300099999999,
+        432.93998999999997,
+        621.22001
+      ],
+      "markdown_file": "tables\\page_010_table_02.md",
+      "csv_file": "tables\\page_010_table_02.csv"
+    },
+    {
+      "table_id": "page_012_table_01",
+      "page": 12,
+      "table_number": 1,
+      "top": 83.65999999999997,
+      "bottom": 193.69999999999993,
+      "x0": 79.10400000000001,
+      "x1": 380.70999,
+      "height": 110.03999999999996,
+      "width": 301.60599,
+      "bbox": [
+        79.10400000000001,
+        83.65999999999997,
+        380.70999,
+        193.69999999999993
+      ],
+      "markdown_file": "tables\\page_012_table_01.md",
+      "csv_file": "tables\\page_012_table_01.csv"
+    },
+    {
+      "table_id": "page_013_table_01",
+      "page": 13,
+      "table_number": 1,
+      "top": 276.77001,
+      "bottom": 424.12999499999995,
+      "x0": 101.66,
+      "x1": 435.09999,
+      "height": 147.35998499999994,
+      "width": 333.43998999999997,
+      "bbox": [
+        101.66,
+        276.77001,
+        435.09999,
+        424.12999499999995
+      ],
+      "markdown_file": "tables\\page_013_table_01.md",
+      "csv_file": "tables\\page_013_table_01.csv"
+    },
+    {
+      "table_id": "page_015_table_01",
+      "page": 15,
+      "table_number": 1,
+      "top": 162.019995,
+      "bottom": 702.5800099999999,
+      "x0": 64.66610526315789,
+      "x1": 477.7884157894737,
+      "height": 540.5600149999999,
+      "width": 413.1223105263158,
+      "bbox": [
+        64.66610526315789,
+        162.019995,
+        477.7884157894737,
+        702.5800099999999
+      ],
+      "markdown_file": "tables\\page_015_table_01.md",
+      "csv_file": "tables\\page_015_table_01.csv"
+    }
+  ]
+}
